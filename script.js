@@ -21,7 +21,7 @@
 const CLOUD_CONFIG = {
     // JSONBin.io API 密钥（注册后获取）
     // 注册地址：https://jsonbin.io/
-    API_KEY: '$2a$10$mJaMsKFlEO6DQAmTYeku7ehw/aNfm12jaCf7ghX4VZqQjcHkt/XL.', // ← 替换为你的 API Key
+    API_KEY: '$2a$10$piWdR/6imp/MhCTWcS6p..Td8ajL3IbQ9WN7rH3.YKq1ufZrvcwKC', // ← 替换为你的 API Key
     
     // Bin ID（创建后自动获取）
     BIN_ID: '69d76aed856a68218914688b', // ← 替换为你的 Bin ID
